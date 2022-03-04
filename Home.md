@@ -4,7 +4,8 @@ Bem vindo à wiki do projeto ManaLynx!
 
 ![Requisitos Funcionais](ReqFunc.md)
 
-{{#mermaid:graph TD
+{{#mermaid:graph 
+    TD
     A[Christmas] -->|Get money| B(Go shopping)
     B --> C{Let me think}
     C -->|One| D[Laptop]
